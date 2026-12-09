@@ -12,7 +12,7 @@ export default function HomePage() {
   return (
     <main className="container">
       <section className="hero-banner">
-        <span className="hero-tag">NEW SEASON GEAR // PADDOCK</span>
+        <span className="hero-tag">NEW SEASONn GEAR // PADDOCK</span>
         <h1 className="hero-title">
           Wear the Speed. <span>F1 Style.</span>
         </h1>

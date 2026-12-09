@@ -19,7 +19,7 @@ export default function ProfilePage() {
   }
 
   const imageUrl = profile.profileImage
-    ? `http://localhost:5000${profile.profileImage}`
+    ? profile.profileImage
     : "https://via.placeholder.com/88x88/000000/FFFFFF?text=F1";
 
   return (
